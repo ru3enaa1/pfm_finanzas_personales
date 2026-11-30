@@ -195,9 +195,9 @@ aplicación aparte, hermana de Pfm, que se instala desde el navegador y
 | | |
 |---|---|
 | **Vendí y Gasté** | Dos botones. Una venta se anota tocando el producto; un gasto, escogiendo en qué fue y cuánto |
-| **Anotar hablando** | En prueba, y se enciende en Ajustes. Se dice «vendí dos gorros de lana a doña Inés, paga después» y la app llena el formulario; nada se guarda hasta que la persona lo confirma con un toque. Entiende también los encargos («me encargaron dos bufandas para el viernes»), lo que llega, lo que pagan, los precios nuevos y cuántos quedan, y responde cuánto debe alguien y qué falta por entregar. Sin señal no puede oír: lo dice y ofrece anotar a mano |
+| **Anotar hablando** | En prueba, y se enciende en Ajustes. Se dice «vendí dos gorros de lana a doña Inés, paga después» y la app llena el formulario; nada se guarda hasta que la persona lo confirma con un toque. Entiende también los encargos («me encargaron dos bufandas para el viernes»), lo que llega, lo que pagan, los precios nuevos y cuántos quedan, y responde cuánto debe alguien y qué falta por entregar. Espera si la persona hace una pausa para pensar y no cuenta las muletillas («eh», «pues», «o sea»). Sin señal no puede oír: lo dice y ofrece anotar a mano |
 | **Paga después** | Lo fiado: quién quedó debiendo y cuánto, y «Me pagó» cuando abona. Se puede dejar debiendo solo una parte de la venta. Lo mismo con lo que el negocio debe a sus proveedores |
-| **Por entregar** | Lo que se encarga hoy y se entrega otro día: para quién, para cuándo, qué dejó y lo que adelantó. Hoy dice cuántos hay, cuál sigue y cuáles se atrasaron; al entregar se dice si pagó lo que faltaba. No cuenta como venta hasta que se entrega |
+| **Por entregar** | Lo que se encarga hoy y se entrega otro día: para quién, para cuándo, qué dejó y lo que adelantó. Hoy dice cuántos hay, cuál sigue y cuáles se atrasaron; al entregar se dice si pagó lo que faltaba. No cuenta como venta hasta que se entrega. En Clientes, cada cliente muestra sus pedidos y lo que falta, aparte de lo que debe |
 | **Recibo por WhatsApp** | De cualquier venta —o de un pedido, con su número y el día de la entrega— sale el recibo, listo para mandárselo al cliente: lo que llevó, lo que abonó y lo que le queda por pagar. Cada negocio escribe una vez lo que su recibo dice al final —su garantía, sus condiciones—, y a quien debe se le manda su cuenta. La app no envía nada sola: abre WhatsApp y la persona lo manda |
 | **Productos y servicios** | Un producto se vende por unidad o por medida (libra, kilo, litro, metro), con su código si lo tiene. Un servicio se cobra por persona, por hora o a precio fijo, como un taller o un plan mensual, o a un precio que cambia cada vez, como un viaje o un arreglo |
 | **Surtir y lo que cuesta** | Lo que llega de un producto se anota en un paso: sube lo que se tiene, guarda a cuánto salió cada pieza y, si quedó debiendo, la deuda con el proveedor. Con el costo, la app dice cuánto se gana en cada pieza y, en Informes, cuánto se ganó en lo vendido. Cada producto dice a quién se le compra |
@@ -250,7 +250,7 @@ acepta, a su Modo Personal—.
 ### Por dentro
 
 Es una PWA con Vite y Preact que guarda en IndexedDB y se sirve como archivos
-estáticos. Lleva **457 pruebas** propias
+estáticos. Lleva **481 pruebas** propias
 (Vitest) y, antes de cada publicación, un revisor que la detiene si el paquete
 trae mapas de código, rutas del equipo, claves o rastros de Pfm.
 
@@ -484,7 +484,7 @@ Fiscal salieron de conversaciones con microempresarios.
   impuesto al consumo (formulario 310) e IVA de los activos fijos
 - Las cifras legales de cada año, con su registro normativo
 - Sitio público: mensaje, planes, preguntas, páginas legales y SEO técnico
-- PFM Cnota: la aplicación del celular (versión 0.23.1, en piloto cerrado por
+- PFM Cnota: la aplicación del celular (versión 0.25, en piloto cerrado por
   invitación), con pedidos por entregar y anotar hablando en prueba, y su lado
   en Pfm
 - El puente entre los dos modos: lo que el dueño saca del negocio le llega, como
