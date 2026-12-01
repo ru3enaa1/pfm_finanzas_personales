@@ -194,7 +194,7 @@ aplicación aparte, hermana de Pfm, que se instala desde el navegador y
 
 | | |
 |---|---|
-| **Vendí y Gasté** | Dos botones. Una venta se anota tocando el producto; un gasto, escogiendo en qué fue y cuánto |
+| **Vendí y Gasté** | Dos botones. Una venta se anota tocando el producto; un gasto, escogiendo en qué fue y cuánto. Lo que más se vende se anota desde Hoy de un solo toque, con Deshacer |
 | **Anotar hablando** | En prueba, y se enciende en Ajustes. Se dice «vendí dos gorros de lana a doña Inés, paga después» y la app llena el formulario; nada se guarda hasta que la persona lo confirma con un toque. Entiende también los encargos («me encargaron dos bufandas para el viernes»), lo que llega, lo que pagan, los precios nuevos y cuántos quedan, y responde cuánto debe alguien y qué falta por entregar. Espera si la persona hace una pausa para pensar y no cuenta las muletillas («eh», «pues», «o sea»). Sin señal no puede oír: lo dice y ofrece anotar a mano |
 | **Paga después** | Lo fiado: quién quedó debiendo y cuánto, y «Me pagó» cuando abona. Se puede dejar debiendo solo una parte de la venta. Lo mismo con lo que el negocio debe a sus proveedores |
 | **Por entregar** | Lo que se encarga hoy y se entrega otro día: para quién, para cuándo, qué dejó y lo que adelantó. Hoy dice cuántos hay, cuál sigue y cuáles se atrasaron; al entregar se dice si pagó lo que faltaba. No cuenta como venta hasta que se entrega. En Clientes, cada cliente muestra sus pedidos y lo que falta, aparte de lo que debe |
@@ -206,7 +206,7 @@ aplicación aparte, hermana de Pfm, que se instala desde el navegador y
 | **Tarjeta de crédito** | Lo comprado con tarjeta es gasto del día, pero no sale de la plata de hoy: Hoy dice aparte cuánto se debe en ella. Se paga toda o compra por compra, y los intereses cuentan como gasto |
 | **Tu plata y la del negocio** | «Saqué para mí» y «Puse de mi bolsillo» mueven la plata que hay en la mano sin contar como gasto ni como venta |
 | **Para qué fue el gasto** | Un gasto puede ir «para» un producto, y la app dice cuánto se le ha gastado y si ya se recuperó |
-| **Hoy** | Cómo va el mes —o el día—: lo vendido, lo gastado y lo que queda |
+| **Hoy** | Lo que queda del mes —o del día—, en grande; debajo, lo vendido y lo gastado, que cambian la lista. En el computador, al lado, lo que está por entregar y lo que le deben al negocio |
 | **Informes** | Por día, semana, mes o año, con lo que más se vendió y lo que más se compró. Un panel compara con el periodo anterior y muestra el mejor día, cómo pagaron y lo que hay por cobrar |
 | **Fotos** | La de un recibo o de un pedido se toma en el momento o se escoge de las que ya hay. En el computador se toma con el celular: se le apunta a un código y la foto llega sola (con Pfm desplegado) |
 | **Copia de seguridad** | Las cuentas se guardan en un archivo y se recuperan en otro celular |
@@ -250,7 +250,7 @@ acepta, a su Modo Personal—.
 ### Por dentro
 
 Es una PWA con Vite y Preact que guarda en IndexedDB y se sirve como archivos
-estáticos. Lleva **481 pruebas** propias
+estáticos. Lleva **499 pruebas** propias
 (Vitest) y, antes de cada publicación, un revisor que la detiene si el paquete
 trae mapas de código, rutas del equipo, claves o rastros de Pfm.
 
@@ -484,7 +484,7 @@ Fiscal salieron de conversaciones con microempresarios.
   impuesto al consumo (formulario 310) e IVA de los activos fijos
 - Las cifras legales de cada año, con su registro normativo
 - Sitio público: mensaje, planes, preguntas, páginas legales y SEO técnico
-- PFM Cnota: la aplicación del celular (versión 0.25, en piloto cerrado por
+- PFM Cnota: la aplicación del celular (versión 0.26.2, en piloto cerrado por
   invitación), con pedidos por entregar y anotar hablando en prueba, y su lado
   en Pfm
 - El puente entre los dos modos: lo que el dueño saca del negocio le llega, como
