@@ -250,7 +250,7 @@ acepta, a su Modo Personal—.
 ### Por dentro
 
 Es una PWA con Vite y Preact que guarda en IndexedDB y se sirve como archivos
-estáticos. Lleva **499 pruebas** propias
+estáticos. Lleva **521 pruebas** propias
 (Vitest) y, antes de cada publicación, un revisor que la detiene si el paquete
 trae mapas de código, rutas del equipo, claves o rastros de Pfm.
 
@@ -484,7 +484,7 @@ Fiscal salieron de conversaciones con microempresarios.
   impuesto al consumo (formulario 310) e IVA de los activos fijos
 - Las cifras legales de cada año, con su registro normativo
 - Sitio público: mensaje, planes, preguntas, páginas legales y SEO técnico
-- PFM Cnota: la aplicación del celular (versión 0.26.6, en piloto cerrado por
+- PFM Cnota: la aplicación del celular (versión 0.27.1, en piloto cerrado por
   invitación), con pedidos por entregar y anotar hablando en prueba, y su lado
   en Pfm
 - El puente entre los dos modos: lo que el dueño saca del negocio le llega, como
