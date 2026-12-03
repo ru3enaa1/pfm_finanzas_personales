@@ -484,7 +484,7 @@ Fiscal salieron de conversaciones con microempresarios.
   impuesto al consumo (formulario 310) e IVA de los activos fijos
 - Las cifras legales de cada año, con su registro normativo
 - Sitio público: mensaje, planes, preguntas, páginas legales y SEO técnico
-- PFM Cnota: la aplicación del celular (versión 0.27.2, en piloto cerrado por
+- PFM Cnota: la aplicación del celular (versión 0.27.3, en piloto cerrado por
   invitación), con pedidos por entregar y anotar hablando en prueba, y su lado
   en Pfm
 - El puente entre los dos modos: lo que el dueño saca del negocio le llega, como
