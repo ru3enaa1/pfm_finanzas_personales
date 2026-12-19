@@ -12,7 +12,7 @@ calendario DIAN por el otro. Sin que ninguna se meta con la otra.
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.16-6DB33F?logo=spring)](https://spring.io/projects/spring-boot)
 [![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)](https://www.mysql.com/)
 [![Thymeleaf](https://img.shields.io/badge/Thymeleaf-3.1-005F0F?logo=thymeleaf)](https://www.thymeleaf.org/)
-[![Pruebas](https://img.shields.io/badge/pruebas-1716-2F9E7E)](#pruebas)
+[![Pruebas](https://img.shields.io/badge/pruebas-1718-2F9E7E)](#pruebas)
 [![OWASP](https://img.shields.io/badge/seguridad-auditada%20seg%C3%BAn%20OWASP-5B8DEF)](#seguridad)
 [![Licencia](https://img.shields.io/badge/licencia-propietaria-C4985A)](#licencia)
 
@@ -57,17 +57,17 @@ Para llevar tu propia plata, sin abrir ninguna empresa.
 
 <img src="docs/capturas/03-panel-personal.png" alt="Panel del Modo Personal">
 
-<sub><b>El panel</b> · saldo de la cuenta, los gastos fijos que aún no se han pagado y los últimos movimientos, sin entrar a ninguna pantalla.</sub>
+<sub><b>El panel</b> · el saldo de todas las cuentas y lo que entró y salió en el mes; debajo, cada cuenta, lo que falta pagar, los avisos y los últimos movimientos, sin entrar a ninguna pantalla.</sub>
 
 <table>
 <tr>
 <td width="50%">
 <img src="docs/capturas/04-transacciones.png" alt="Historial de transacciones por categoría">
-<sub><b>Transacciones</b> · el historial con lo que entra y lo que sale, y el saldo del mes arriba.</sub>
+<sub><b>Movimientos</b> · el historial de la cuenta, día por día, con lo que entró y salió en el mes arriba.</sub>
 </td>
 <td width="50%">
 <img src="docs/capturas/05-presupuestos.png" alt="Presupuestos con barra de avance">
-<sub><b>Presupuestos</b> · un tope por categoría; el de suscripciones ya en ámbar al 70%.</sub>
+<sub><b>Presupuestos</b> · un tope por categoría y los gastos fijos del mes; el de mercado ya en ámbar al 78 %.</sub>
 </td>
 </tr>
 <tr>
@@ -76,8 +76,8 @@ Para llevar tu propia plata, sin abrir ninguna empresa.
 <sub><b>Fondos de ahorro</b> · bolsas con meta anual y su proyección.</sub>
 </td>
 <td width="50%">
-<img src="docs/capturas/07-informes.png" alt="Informes: evolución del saldo y reparto del gasto">
-<sub><b>Informes</b> · la evolución del saldo y en qué se fue el dinero. Exportable.</sub>
+<img src="docs/capturas/07-informes.png" alt="Informes: ahorro del período y evolución del saldo">
+<sub><b>Informes</b> · lo ahorrado en el período, la tasa de ahorro y cómo se movió la plata día a día. Exportable.</sub>
 </td>
 </tr>
 </table>
@@ -213,7 +213,7 @@ aplicación aparte, hermana de Pfm, que se instala desde el navegador y
 
 <img src="docs/capturas/16-cnota-app.png" alt="Tres pantallas de Cnota: Hoy, Vendí y anotar hablando">
 
-<sub><b>La app</b> · <b>Hoy</b> con lo vendido, lo gastado y lo que se debe en la tarjeta; <b>Vendí</b> con dos gorros escogidos y lo que queda de cada producto; y <b>anotar hablando</b>, que muestra lo que entendió y espera el «sí». Con datos de ejemplo.</sub>
+<sub><b>La app</b>, versión 0.30 · <b>Hoy</b> con lo que queda del mes, lo vendido, lo gastado y lo que más se vende; <b>Vendí</b> con la mochila escogida y el total de la venta arriba; y <b>anotar hablando</b>, que muestra lo que entendió y espera el «sí». Con datos de ejemplo.</sub>
 
 La bienvenida pregunta a qué se dedica la persona y con eso arma la app: las
 medidas que ofrece, las categorías de gasto y el aspecto. No hay nada que
@@ -250,7 +250,7 @@ acepta, a su Modo Personal—.
 ### Por dentro
 
 Es una PWA con Vite y Preact que guarda en IndexedDB y se sirve como archivos
-estáticos. Lleva **521 pruebas** propias
+estáticos. Lleva **588 pruebas** propias
 (Vitest) y, antes de cada publicación, un revisor que la detiene si el paquete
 trae mapas de código, rutas del equipo, claves o rastros de Pfm.
 
@@ -300,24 +300,25 @@ distintas**.
 | Framework | Spring Boot 3.5.16 — Web, Data JPA, Security, Validation, Mail |
 | Vistas | Thymeleaf 3.1 con `thymeleaf-extras-springsecurity6` |
 | Base de datos | MySQL 8 |
-| Documentos | Apache PDFBox · Apache POI |
+| Documentos | Apache PDFBox · Apache POI, con la marca y la letra Sora en cada PDF |
 | Construcción | Maven (wrapper incluido) |
 
-Sin framework de front: HTML, CSS y JavaScript sin librerías. Las maquetas del
-sitio público son HTML y CSS, no imágenes — pesan cero, se ven nítidas en
-cualquier pantalla y no envejecen cuando la aplicación cambia.
+Sin framework de front: HTML, CSS y JavaScript propios; la única librería es
+Chart.js, para las gráficas. En la página de inicio, los dos modos se muestran
+con capturas en WebP de unos 35 KB; las demás maquetas del sitio público son
+HTML y CSS, no imágenes: pesan casi nada y se ven nítidas en cualquier pantalla.
 
 ### Dimensiones
 
 | | |
 |---|---|
-| Código Java | ~70.300 líneas en 574 clases |
+| Código Java | ~70.800 líneas en 576 clases |
 | Entidades | 79 |
 | Servicios | 99 |
-| Plantillas | 130 |
+| Plantillas | 126 |
 | Endpoints HTTP | 334 |
-| Código de pruebas | ~49.200 líneas en 173 clases |
-| Pruebas | **1.716** |
+| Código de pruebas | ~49.300 líneas en 173 clases |
+| Pruebas | **1.718** |
 
 ---
 
@@ -363,6 +364,13 @@ compra para revender y cuenta lo que hay, el sistema que el Decreto 2706 de 2012
 permite a las microempresas. El inventario valorizado, con costo promedio, es del
 Modo Empresa.
 
+**Un logo hecho de los dos modos.** El símbolo son dos piezas: una moneda, que
+es el Modo Personal, y una celda de libro contable, que es el Modo Empresa. Va a
+una sola tinta —negra sobre claro, blanca sobre oscuro— y esas mismas piezas
+marcan cada modo dentro de la aplicación. Los PDF que se exportan llevan la
+misma marca y la misma letra, Sora, que tiene licencia libre (OFL); los Excel,
+el encabezado en la tinta de la marca.
+
 **El esquema se versiona a mano y es idempotente.** `ddl-auto` está en `none`.
 Cada migración vive en `database/schema.sql` y puede volver a ejecutarse sin
 romper nada.
@@ -371,10 +379,10 @@ romper nada.
 
 ## Pruebas
 
-**1.716 pruebas, todas verdes con `clean`** — unas 49.200 líneas de código de
-prueba para 70.300 de producción.
+**1.718 pruebas, todas verdes con `clean`** — unas 49.300 líneas de código de
+prueba para 70.800 de producción.
 
-No son 1.716 comprobaciones de que un método devuelve lo que devuelve. Hay tres
+No son 1.718 comprobaciones de que un método devuelve lo que devuelve. Hay tres
 familias, y cada una nació de un fallo real que la anterior no habría cogido.
 
 ### 1 · Lo que solo se ve mirando
@@ -419,7 +427,7 @@ Top 10**.
 | `PostsExigenCsrfTest` | Que las ~150 rutas que escriben **exijan su token**, y que ninguna atienda a un anónimo |
 | `AislamientoEntreEmpresasTest` | Que una empresa no vea a otra, ni por pantalla, ni por sesión forzada, ni por export |
 | `RecursosHijosAcotadosTest` | Que un soporte o una factura no se sirvan por su id a secas |
-| `NadaSeInyectaEnLaPantallaTest` | XSS, en las 130 plantillas y en lo que devuelve el servidor |
+| `NadaSeInyectaEnLaPantallaTest` | XSS, en las 126 plantillas y en lo que devuelve el servidor |
 | `CadenasDeAtaqueTest` | Siete cadenas completas: escalada de rol, robo de sesión, plan vencido |
 | `NadaSensibleSeEscapaTest` | Que una contraseña no acabe nunca en el archivo de registro |
 | `FormularioNoPrometeMasQueLaEntidadTest` | Que ningún formulario acepte más de lo que la base aguanta |
