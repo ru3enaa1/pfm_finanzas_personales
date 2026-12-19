@@ -12,7 +12,7 @@ calendario DIAN por el otro. Sin que ninguna se meta con la otra.
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.16-6DB33F?logo=spring)](https://spring.io/projects/spring-boot)
 [![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)](https://www.mysql.com/)
 [![Thymeleaf](https://img.shields.io/badge/Thymeleaf-3.1-005F0F?logo=thymeleaf)](https://www.thymeleaf.org/)
-[![Pruebas](https://img.shields.io/badge/pruebas-1718-2F9E7E)](#pruebas)
+[![Pruebas](https://img.shields.io/badge/pruebas-1729-2F9E7E)](#pruebas)
 [![OWASP](https://img.shields.io/badge/seguridad-auditada%20seg%C3%BAn%20OWASP-5B8DEF)](#seguridad)
 [![Licencia](https://img.shields.io/badge/licencia-propietaria-C4985A)](#licencia)
 
@@ -312,13 +312,13 @@ HTML y CSS, no imágenes: pesan casi nada y se ven nítidas en cualquier pantall
 
 | | |
 |---|---|
-| Código Java | ~70.800 líneas en 576 clases |
+| Código Java | ~70.900 líneas en 577 clases |
 | Entidades | 79 |
 | Servicios | 99 |
 | Plantillas | 126 |
 | Endpoints HTTP | 334 |
-| Código de pruebas | ~49.300 líneas en 173 clases |
-| Pruebas | **1.718** |
+| Código de pruebas | ~49.500 líneas en 174 clases |
+| Pruebas | **1.729** |
 
 ---
 
@@ -379,10 +379,10 @@ romper nada.
 
 ## Pruebas
 
-**1.718 pruebas, todas verdes con `clean`** — unas 49.300 líneas de código de
-prueba para 70.800 de producción.
+**1.729 pruebas, todas verdes con `clean`** — unas 49.500 líneas de código de
+prueba para 70.900 de producción.
 
-No son 1.718 comprobaciones de que un método devuelve lo que devuelve. Hay tres
+No son 1.729 comprobaciones de que un método devuelve lo que devuelve. Hay tres
 familias, y cada una nació de un fallo real que la anterior no habría cogido.
 
 ### 1 · Lo que solo se ve mirando
