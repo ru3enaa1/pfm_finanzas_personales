@@ -12,7 +12,7 @@ calendario DIAN por el otro. Sin que ninguna se meta con la otra.
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.5.16-6DB33F?logo=spring)](https://spring.io/projects/spring-boot)
 [![MySQL](https://img.shields.io/badge/MySQL-8-4479A1?logo=mysql)](https://www.mysql.com/)
 [![Thymeleaf](https://img.shields.io/badge/Thymeleaf-3.1-005F0F?logo=thymeleaf)](https://www.thymeleaf.org/)
-[![Pruebas](https://img.shields.io/badge/pruebas-1729-2F9E7E)](#pruebas)
+[![Pruebas](https://img.shields.io/badge/pruebas-1731-2F9E7E)](#pruebas)
 [![OWASP](https://img.shields.io/badge/seguridad-auditada%20seg%C3%BAn%20OWASP-5B8DEF)](#seguridad)
 [![Licencia](https://img.shields.io/badge/licencia-propietaria-C4985A)](#licencia)
 
@@ -317,8 +317,8 @@ HTML y CSS, no imágenes: pesan casi nada y se ven nítidas en cualquier pantall
 | Servicios | 99 |
 | Plantillas | 126 |
 | Endpoints HTTP | 334 |
-| Código de pruebas | ~49.500 líneas en 174 clases |
-| Pruebas | **1.729** |
+| Código de pruebas | ~49.700 líneas en 175 clases |
+| Pruebas | **1.731** |
 
 ---
 
@@ -371,6 +371,12 @@ marcan cada modo dentro de la aplicación. Los PDF que se exportan llevan la
 misma marca y la misma letra, Sora, que tiene licencia libre (OFL); los Excel,
 el encabezado en la tinta de la marca.
 
+**El color de la marca no es color de letra.** El dorado y el teal son tonos de
+fondo, de borde y de ícono. Escritos como letra daban de 1,9 a 3,3:1 en el tema
+claro, por debajo del 4,5:1 que pide la WCAG. Cada uno tiene su tinta de letra,
+más honda en claro y más clara en oscuro, que pasa sobre todas las superficies;
+una prueba la mide en los dos temas.
+
 **El esquema se versiona a mano y es idempotente.** `ddl-auto` está en `none`.
 Cada migración vive en `database/schema.sql` y puede volver a ejecutarse sin
 romper nada.
@@ -379,10 +385,10 @@ romper nada.
 
 ## Pruebas
 
-**1.729 pruebas, todas verdes con `clean`** — unas 49.500 líneas de código de
+**1.731 pruebas, todas verdes con `clean`** — unas 49.700 líneas de código de
 prueba para 70.900 de producción.
 
-No son 1.729 comprobaciones de que un método devuelve lo que devuelve. Hay tres
+No son 1.731 comprobaciones de que un método devuelve lo que devuelve. Hay tres
 familias, y cada una nació de un fallo real que la anterior no habría cogido.
 
 ### 1 · Lo que solo se ve mirando
@@ -397,7 +403,7 @@ fija con una prueba, o vuelve.**
 | `PagoIdempotenteTest` | Que un pago repetido cobre dos veces |
 | `PlantillasSanasTest` | Comentarios mal cerrados y `confirm()` del navegador |
 | `SeoTest` | Canónica que ignora la cabecera `Host`, JSON-LD válido y precios que no se duplican |
-| `ContrasteAaTest` | Que un cambio de color deje texto por debajo del mínimo legible |
+| `ContrasteAaTest` · `TintasDeLetraTest` | Que un cambio de color deje texto por debajo del mínimo legible, o que el dorado y el teal de la marca vuelvan a usarse como letra |
 | `LandingComprobadoTest` | Anclas rotas, imágenes sin `alt`, títulos repetidos |
 | `LogotipoSinDeformarTest` · `BarraSuperiorTest` | Dos defectos visuales reales que llegaron a producirse y no rompían nada |
 | `ConfiguracionProduccionTest` | Que algo pensado para desarrollo se cuele en producción |
