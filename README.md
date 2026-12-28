@@ -213,7 +213,7 @@ aplicación aparte, hermana de Pfm, que se instala desde el navegador y
 
 <img src="docs/capturas/16-cnota-app.png" alt="Tres pantallas de Cnota: Hoy, Vendí y anotar hablando">
 
-<sub><b>La app</b>, versión 0.35.3 · <b>Hoy</b> con lo que queda del mes, lo vendido, lo gastado y lo que más se vende; <b>Vendí</b>, una página de la hoja del +, con la mochila escogida y el total en el botón; y <b>anotar hablando</b>, que muestra lo que entendió y espera el «sí». Con datos de ejemplo.</sub>
+<sub><b>La app</b>, versión 0.35.4 · <b>Hoy</b> con lo que queda del mes, lo vendido, lo gastado y lo que más se vende; <b>Vendí</b>, una página de la hoja del +, con la mochila escogida y el total en el botón; y <b>anotar hablando</b>, que muestra lo que entendió y espera el «sí». Con datos de ejemplo.</sub>
 
 La bienvenida pregunta a qué se dedica la persona y con eso arma la app: las
 medidas que ofrece, las categorías de gasto y el aspecto. No hay nada que
@@ -250,7 +250,7 @@ acepta, a su Modo Personal—.
 ### Por dentro
 
 Es una PWA con Vite y Preact que guarda en IndexedDB y se sirve como archivos
-estáticos. Lleva **682 pruebas** propias
+estáticos. Lleva **686 pruebas** propias
 (Vitest) y, antes de cada publicación, un revisor que la detiene si el paquete
 trae mapas de código, rutas del equipo, claves o rastros de Pfm.
 
@@ -498,7 +498,7 @@ Fiscal salieron de conversaciones con microempresarios.
   impuesto al consumo (formulario 310) e IVA de los activos fijos
 - Las cifras legales de cada año, con su registro normativo
 - Sitio público: mensaje, planes, preguntas, páginas legales y SEO técnico
-- PFM Cnota: la aplicación del celular (versión 0.35.3, en piloto cerrado por
+- PFM Cnota: la aplicación del celular (versión 0.35.4, en piloto cerrado por
   invitación), con pedidos por entregar y anotar hablando en prueba, y su lado
   en Pfm
 - El puente entre los dos modos: lo que el dueño saca del negocio le llega, como
